@@ -35,6 +35,34 @@ card-game-helper/
    pip install -r requirements.txt
    ```
 
+## Usage
+
+### Running the Application
+
+```bash
+# Run the main application (currently shows available components)
+python main.py
+
+# Enable debug logging
+python main.py --debug
+```
+
+### Testing Components
+
+The application includes test modes for the implemented components:
+
+```bash
+# Test screenshot capture functionality
+python main.py --test-screenshot
+
+# Test credential manager functionality
+python main.py --test-credentials
+```
+
+**Note:** The full application is still under development. Currently implemented:
+- Screenshot Capturer (Windows API integration)
+- Credential Manager (Windows Credential Manager wrapper)
+
 ## Development
 
 ### Running Tests

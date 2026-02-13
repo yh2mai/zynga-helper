@@ -4,6 +4,8 @@ __version__ = "0.1.0"
 
 from src.screenshot_capturer import ScreenshotCapturer, InvalidResolutionError, CaptureError
 from src.credential_manager import WindowsCredentialManager, CredentialError
+from src.llm_provider import LLMProvider, OpenAIProvider, ClaudeProvider, GeminiProvider, APIError
+from src.error_handler import ErrorHandler, GameDetectionError, AdapterError
 
 __all__ = [
     'ScreenshotCapturer',
@@ -11,4 +13,12 @@ __all__ = [
     'CaptureError',
     'WindowsCredentialManager',
     'CredentialError',
+    'LLMProvider',
+    'OpenAIProvider',
+    'ClaudeProvider',
+    'GeminiProvider',
+    'APIError',
+    'ErrorHandler',
+    'GameDetectionError',
+    'AdapterError',
 ]
